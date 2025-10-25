@@ -667,7 +667,7 @@ print_final_instructions() {
   ✅ Ollama (with GPU support)
   ✅ n8n (running in Docker)
   ✅ Python 3.12 + Security Tools
-  ✅ Node.js 20
+  ✅ Node.js 20.
 
 🚀 Quick Commands:
   cyber-range-start    # Start all services
